@@ -32,8 +32,8 @@ module WidgetBarrel
 			{
 				Gauge.initialize(properties["Location"],properties["Decoration"][0],properties["Colors"],bitmaps);
 				self._multiplier = properties["Decoration"][0]["Multiplier"];
-				self._decorationList = properties["Decoration"];				
-				var scale = properties["Location"]["r"]/120.0;
+				self._decorationList = properties["Decoration"];
+				//var scale = properties["Location"]["r"]/120.0;
 
 				self._hand = new Hand(
 					{:x => self._x, :y => self._y},
